@@ -6,39 +6,46 @@ A complete Data Engineering project that extracts, transforms, stores, and analy
 
 ## 📌 Project Overview
 
-This project demonstrates the implementation of a real-world Data Engineering workflow:
+Exchange Rates Tracker demonstrates a complete Data Engineering workflow, from data extraction to analytical reporting.
 
-- Extract exchange rates from a public API
-- Transform raw JSON data into a structured dataset
-- Load data into PostgreSQL
-- Analyze currency data
-- Generate visual reports
-- Build an interactive dashboard with Streamlit
+The project collects exchange rates from a public API, transforms the raw data into a structured format, stores it in PostgreSQL, and generates visual analyses of the strongest currencies across different continents.
 
-The objective is to showcase skills in API integration, ETL development, data storage, data analysis, and data visualization.
+This project showcases practical skills in:
+
+- API Integration
+- ETL Pipeline Development
+- Data Transformation
+- PostgreSQL Database Management
+- Data Analysis
+- Data Visualization
+- Git & GitHub Version Control
 
 ---
 
 ## 🚀 Technologies Used
 
 ### Data Engineering
+
 - Python
 - Pandas
 - Requests
 
 ### Database
+
 - PostgreSQL
 - SQLAlchemy
 - Psycopg2
 
 ### Data Visualization
+
 - Matplotlib
-- Streamlit
 
 ### Testing
+
 - Pytest
 
 ### Environment Management
+
 - Virtual Environment (venv)
 - Python Dotenv
 
@@ -91,9 +98,11 @@ exchange-rates-tracker/
 
 ## ⚙️ ETL Pipeline
 
-### 1️⃣ Extraction
+### 1️⃣ Data Extraction
 
-Download exchange rates from a public API.
+The extraction layer connects to a public Exchange Rates API and downloads the latest currency exchange rates.
+
+Run:
 
 ```bash
 python extraction/extract_rates.py
@@ -107,9 +116,11 @@ data/raw/rates.json
 
 ---
 
-### 2️⃣ Transformation
+### 2️⃣ Data Transformation
 
-Convert raw JSON data into a structured CSV file.
+The transformation layer converts raw JSON data into a clean and structured CSV dataset.
+
+Run:
 
 ```bash
 python transformation/transform_rates.py
@@ -123,11 +134,11 @@ data/processed/exchange_rates.csv
 
 ---
 
-### 3️⃣ Loading
+### 3️⃣ Data Loading
 
-Store processed data in PostgreSQL.
+The processed dataset is loaded into PostgreSQL for storage and analysis.
 
-Create database:
+Create the database:
 
 ```sql
 CREATE DATABASE exchange_rates_db;
@@ -147,15 +158,17 @@ python database/load_postgres.py
 
 ---
 
-### 4️⃣ Analysis
+### 4️⃣ Data Analysis & Visualization
 
-Generate visual reports comparing the strongest currencies by continent.
+The analysis module generates visual reports highlighting the strongest currencies across continents.
+
+Run:
 
 ```bash
 python analysis/currency_analysis.py
 ```
 
-Generated charts are stored in:
+Generated charts are automatically saved in:
 
 ```text
 dashboard/assets/
@@ -213,6 +226,18 @@ dashboard/assets/
 
 ---
 
+## 📈 Key Features
+
+- Automated API data extraction
+- JSON to CSV transformation
+- PostgreSQL data loading
+- Multi-step ETL pipeline
+- Currency comparison analysis
+- Continent-based visual reporting
+- Reproducible workflow
+
+---
+
 ## 🧪 Running Tests
 
 ```bash
@@ -229,7 +254,7 @@ pytest
 git clone https://github.com/Alpha38diallo/exchange-rates-tracker.git
 ```
 
-### Move into the Project
+### Move into the Project Directory
 
 ```bash
 cd exchange-rates-tracker
@@ -243,16 +268,10 @@ python3 -m venv venv
 
 ### Activate the Environment
 
-macOS / Linux:
+macOS/Linux:
 
 ```bash
 source venv/bin/activate
-```
-
-Windows:
-
-```bash
-venv\Scripts\activate
 ```
 
 ### Install Dependencies
@@ -267,19 +286,19 @@ pip install -r requirements.txt
 
 ✅ REST API Integration
 
-✅ JSON Data Processing
-
 ✅ ETL Pipeline Development
 
-✅ Data Cleaning & Transformation
+✅ JSON Data Processing
+
+✅ Data Cleaning and Transformation
 
 ✅ PostgreSQL Database Management
 
 ✅ SQL Data Loading
 
-✅ Data Visualization with Matplotlib
+✅ Data Analysis with Pandas
 
-✅ Dashboard Development with Streamlit
+✅ Data Visualization with Matplotlib
 
 ✅ Automated Testing with Pytest
 
@@ -289,12 +308,16 @@ pip install -r requirements.txt
 
 ## 🎯 Future Improvements
 
-- Historical exchange rate tracking
-- Automated daily updates
-- Docker containerization
-- Apache Airflow orchestration
-- Interactive financial indicators
-- Cloud deployment (AWS, Azure, GCP)
+Planned enhancements for future versions:
+
+- Develop an interactive Business Intelligence dashboard
+- Build a Streamlit analytical application
+- Add historical exchange rate tracking
+- Automate daily data ingestion
+- Dockerize the entire pipeline
+- Implement workflow orchestration with Apache Airflow
+- Deploy the project to a cloud platform (AWS, Azure, or GCP)
+- Add advanced financial KPIs and trend analysis
 
 ---
 
